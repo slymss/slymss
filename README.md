@@ -2,10 +2,6 @@
   <img src="assets/header.svg" alt="Gottermord — Junior Web Developer. An animated wordmark and geometric monogram on a graphite background." width="100%" />
 </div>
 
-### Hello, GitHub
-
-*December 2026* — I'm Gottermord, a junior web developer. I've started sharing my work here as I learn by building. These projects are my first steps, and I'm continuing to improve them as I grow.
-
 ## About
 
 I'm a junior web developer building responsive websites and practical web apps. I enjoy turning clear layouts into interfaces that feel considered, work across screen sizes, and stay easy to use.
