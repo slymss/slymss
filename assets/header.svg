@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Gottermord — Junior Web Developer</title>
+  <desc id="desc">Graphite banner with a gently shifting teal and violet wordmark and geometric monogram.</desc>
+  <defs>
+    <linearGradient id="iridescent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#dcebe8"><animate attributeName="stop-color" values="#dcebe8;#8bc2c0;#c9d4e9;#dcebe8" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset=".48" stop-color="#82b7b6"><animate attributeName="stop-color" values="#82b7b6;#c5cce6;#9ed0c8;#82b7b6" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#b9bfe0"><animate attributeName="stop-color" values="#b9bfe0;#d2e7e2;#91adcd;#b9bfe0" dur="9s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="320" fill="#141b20"/>
+  <g fill="none" stroke="#344247" stroke-width="1">
+    <path d="M40 40H920V280H40Z"/>
+    <path d="M40 96H920M40 238H920M742 40V280" opacity=".55"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="65" y="76" fill="#789e9c" font-size="15" font-weight="700" letter-spacing="3">WEB DEVELOPMENT / 01</text>
+    <text x="59" y="190" fill="url(#iridescent)" font-size="80" font-weight="700" letter-spacing="-3">Gottermord</text>
+    <text x="65" y="270" fill="#b9c9c7" font-size="29" letter-spacing=".7">Junior Web Developer</text>
+  </g>
+  <g fill="none" stroke="url(#iridescent)" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M854 117H794L773 138V184L794 205H851V166H818"/>
+    <path d="M818 166H854" stroke-width="3"/>
+  </g>
+  <path d="M773 225H854" stroke="#536968" stroke-width="1"/>
+</svg>
+
